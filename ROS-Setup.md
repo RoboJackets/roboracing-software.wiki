@@ -6,7 +6,7 @@ ROS comes in several flavors. We will be using ROS Groovy on Ubuntu 12.04. Follo
 
 ### 2. Catkin
 
-ROS uses catkin as it's build system. We will be setting up our workspace as follows:
+ROS uses `catkin` as it's build system. We will be setting up our workspace as follows:
 
     mkdir ~/catkin_ws
     mkdir ~/catkin_ws/src
