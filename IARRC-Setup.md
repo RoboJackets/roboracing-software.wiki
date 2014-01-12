@@ -1,4 +1,4 @@
-### 1. Installing ROS
+### 1. ROS Installation
 
 ROS comes in several flavors. We will be using ROS Groovy on Ubuntu 12.04. Follow all the installation instructions here (grab the "Desktop-Full Install"): 
 
