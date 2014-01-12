@@ -1,8 +1,10 @@
 ### 1. Installation
 
-ROS comes in several flavors. We will be using ROS Groovy on Ubuntu 12.04. Follow all the installation instructions here: 
+ROS comes in several flavors. We will be using ROS Groovy on Ubuntu 12.04. Follow all the installation instructions here (grab the "Desktop-Full Install"): 
 
 [ROS Groovy Installation Instructions](http://wiki.ros.org/groovy/Installation/Ubuntu)
+
+Please make sure you install ROS Groovy before the first meeting because the installation is quite large >1GB.
 
 ### 2. Catkin
 
