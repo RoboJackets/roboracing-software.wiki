@@ -1,4 +1,4 @@
-### 1. Installation
+### 1. Installing ROS
 
 ROS comes in several flavors. We will be using ROS Groovy on Ubuntu 12.04. Follow all the installation instructions here (grab the "Desktop-Full Install"): 
 
@@ -6,7 +6,7 @@ ROS comes in several flavors. We will be using ROS Groovy on Ubuntu 12.04. Follo
 
 Please make sure you install ROS Groovy before the first meeting because the installation is quite large (>1GB).
 
-### 2. Catkin
+### 2. Catkin Workspace
 
 ROS uses `catkin` as it's build system. We will be setting up our workspace as follows:
 
