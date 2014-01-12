@@ -1,10 +1,10 @@
-### Installation
+### 1. Installation
 
 ROS comes in several flavors. We will be using ROS Groovy on Ubuntu 12.04. Follow all the installation instructions here: 
 
 [ROS Groovy Installation Instructions](http://wiki.ros.org/groovy/Installation/Ubuntu)
 
-### Catkin
+### 2. Catkin
 
 ROS uses catkin as it's build system. We will be setting up our workspace as follows:
 
@@ -13,7 +13,7 @@ ROS uses catkin as it's build system. We will be setting up our workspace as fol
     cd ~/catkin_ws/src
     git clone git@github.com:RoboJackets/iarrc-software.git iarrc
 
-These instructions create our catkin workspace and cloned our IARRC repository into said workspace. Now, we setup our environment to know about the catkin workspace.
+Now that we've setup our catkin workspace and cloned the IARRC repository, we will setup our environment to know about the catkin workspace.
 
     echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
     source ~/.bashrc
@@ -23,3 +23,4 @@ To build, do the following:
     cd ~/catkin_ws
     catkin_make
 
+Note that `catkin` is a wrapper around `CMake`.
