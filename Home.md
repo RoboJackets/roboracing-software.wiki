@@ -1,6 +1,6 @@
 Welcome to the iarrc-software wiki!
 
-Before you begin, take [this](google.com) [with](http://wiki.ros.org/) [you](http://answers.ros.org/questions/).
+Before you begin, take [this](http://google.com) [with](http://wiki.ros.org/) [you](http://answers.ros.org/questions/).
 
 ### 1. Setup
 
