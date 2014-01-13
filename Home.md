@@ -28,8 +28,9 @@ This is not a complete list!
 
 ### 4. Qt Creator
 
-Because `catkin` is `CMake` based, qtcreator will give you nice autocomplete
+Because `catkin` is `CMake` based, QtCreator will give you nice autocomplete
 
     sudo apt-get install qtcreator
+    qtcreator
 
 Open projects by point QtCreator at the `CMakeLists.txt` in the iarrc packages. For instance, point it at `iarrc/iarrc_tutorials/CMakeLists.txt`.
