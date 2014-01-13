@@ -6,6 +6,8 @@ When in doubt use the command line `-h` or `--help` flag and read the documentat
 
 I've listed below the command line tools that I used most frequently. But, keep in mind that this list is not exhaustive. ROS maintains fairly thorough [documentation](http://wiki.ros.org/) and [tutorials](http://wiki.ros.org/ROS/Tutorials) which I recommend you peruse.
 
+Additionally, checkout the [ROS cheatsheet](http://download.ros.org/downloads/ROScheatsheet.pdf).
+
 ### 2. Startup
 
 [*roscore*](http://wiki.ros.org/roscore)
