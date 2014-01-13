@@ -22,4 +22,14 @@ What does this mean for us? Less work; faster results. **But, this is only true 
 
 ### 3. ROS Tools
 
+This is not a complete list!
+
 [ROS Tools and Utilities](https://github.com/RoboJackets/iarrc-software/wiki/ROS-Tools-and-Utilities)
+
+### 4. Qt Creator
+
+Because `catkin` is `CMake` based, qtcreator will give you nice autocomplete
+
+    sudo apt-get install qtcreator
+
+Open projects by point QtCreator at the `CMakeLists.txt` in the iarrc packages. For instance, point it at `iarrc/iarrc_tutorials/CMakeLists.txt`.
