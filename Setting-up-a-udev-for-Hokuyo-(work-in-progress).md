@@ -1,4 +1,5 @@
 The reference pages:
+
 http://robots.mobilerobots.com/wiki/Linux_udev_USB_Device_Permissions_Configuration
 
 http://wiki.ros.org/hokuyo_node (step 6)
