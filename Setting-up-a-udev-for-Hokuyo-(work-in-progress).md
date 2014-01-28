@@ -1,6 +1,8 @@
 The reference pages:
 http://robots.mobilerobots.com/wiki/Linux_udev_USB_Device_Permissions_Configuration
+
 http://wiki.ros.org/hokuyo_node (step 6)
+
 http://manpages.ubuntu.com/manpages/precise/man7/udev.7.html
 
 1. Go to /etc/udev/rules.d
