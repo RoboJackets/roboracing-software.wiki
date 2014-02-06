@@ -2,6 +2,11 @@ Welcome to the iarrc-software wiki!
 
 Before you begin, take [this](http://google.com) [with](http://wiki.ros.org/) [you](http://answers.ros.org/questions/).
 
+Office hours:
+Location: CoC 337
+Alex: MWF 12-2, 3-5
+Eric: WF 12-3, Th 1:30-3
+
 ### 1. Setup
 
 Follow the link below to get setup with ROS and our code.
