@@ -10,6 +10,8 @@ Alex: MWF 12-2, 3-5
 
 Eric: WF 12-3, Th 1:30-3
 
+
+
 ### 1. Setup
 
 Follow the link below to get setup with ROS and our code.
@@ -42,3 +44,35 @@ Because `catkin` is `CMake` based, QtCreator will give you nice autocomplete
     qtcreator
 
 Open projects by point QtCreator at the `CMakeLists.txt` in the iarrc packages. For instance, point it at `iarrc/iarrc_tutorials/CMakeLists.txt`.
+
+### 5. IARRC Roadmap
+
+* Electronics
+    * RC car placement
+        * Removable sensors
+    * Power and switch to traffic light
+    * RC power board
+    * Servo control of rear wheels
+    * Servo control of turning
+    * Encoder feedback
+    * IMU ?
+* PANDA Board
+    * Install ROS & packages (possibly build onboard)
+    * Test HOKUYO
+    * Test USB camera
+* Motor I/O
+    * Programmatic interface
+* Camera
+    * Rolling Shutter
+    * Overexposure
+    * Road tracking
+    * Cone tracking
+    * Unmarked road tracking
+    * Stoplight tracking
+* Hokuyo
+    * Fix connectors
+    * Outdoor test (low priority)
+    * Cone detection
+* Joystick
+    * ROS joystick interface
+    * Joystick control of RC
