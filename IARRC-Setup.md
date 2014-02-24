@@ -20,7 +20,7 @@ Now that we've setup our catkin workspace and cloned the IARRC repository, we wi
     echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
     source ~/.bashrc
 
-Appending that line to your `.bashrc` ensures that every new `bash` session you open knows about the catkin workspace. Note: You only need to `echo` that line into your bashrc once.
+Appending that line to your `.bashrc` ensures that every new `bash` session you open knows about the catkin workspace. Note: Once that line is in your `.bashrc` every new `bash` session will be setup to use ROS.
 
 To build, do the following:
 
