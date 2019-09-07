@@ -21,7 +21,7 @@ This is not a complete list!
 
 [ROS Tools and Utilities](https://github.com/RoboJackets/iarrc-software/wiki/ROS-Tools-and-Utilities)
 
-### Style Guide
+### 3. Style Guide
 
 For consistency and ease of use, Documentation added to this repository should adhere to the [ROS StyleGuide](http://wiki.ros.org/StyleGuide).
 
